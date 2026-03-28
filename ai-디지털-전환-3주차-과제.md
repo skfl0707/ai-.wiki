@@ -21,7 +21,7 @@ AI는 포켓몬 자체보다 배경의 색상이나 패턴에 더 큰 영향을 
 풀타입인 두코를 넣었는데 물타입과 불타입이 섞여있어서 풀타입을 더 추가
 
 <img width="1308" height="960" alt="image" src="https://github.com/user-attachments/assets/21a62b5b-7ab6-49ac-93bb-e92abe2b00af" />
-개선 후 많이 나아짐
+개선 후 조금 나아짐
 
 결과 공유
 만든 ai: 포켓몬 타입 분류와 과일 분류
