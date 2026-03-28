@@ -1,3 +1,4 @@
+<img width="1297" height="949" alt="image" src="https://github.com/user-attachments/assets/59b68bf0-c0b7-4bed-879a-87ca60764771" />
 1. 데이터 수집 및 학습
 핵심 원리: AI는 단순히 "이건 피카츄다"라고 기억하는 것이 아니라, 업로드된 이미지들 사이의 공통적인 시각적 특징을 추출합니다.
 
@@ -16,10 +17,10 @@ AI는 포켓몬 자체보다 배경의 색상이나 패턴에 더 큰 영향을 
 초록색인 '이상해씨'라도 배경이 파란 바다라면 AI는 이를 '물 타입'으로 오판할 확률이 높다.
 
 데이터 추가로 해결
-<img width="1312" height="962" alt="570849492-e9d012b3-1a15-447a-87de-9b8c0629e0a9" src="https://github.com/user-attachments/assets/235bcaf3-d23b-4135-914a-22b5cb224f90" />
-풀타입인 두코를 넣었는데 물타입이 섞여있어서 풀타입을 더 추가
+<img width="1297" height="949" alt="image" src="https://github.com/user-attachments/assets/b36e6b4f-701e-4b02-8d09-d2380cf70b99" />
+풀타입인 두코를 넣었는데 물타입과 불타입이 섞여있어서 풀타입을 더 추가
 
-<img width="1259" height="921" alt="image" src="https://github.com/user-attachments/assets/d633e525-9052-4ca1-ad2e-dddad7fc39e9" />
+<img width="1308" height="960" alt="image" src="https://github.com/user-attachments/assets/21a62b5b-7ab6-49ac-93bb-e92abe2b00af" />
 개선 후 많이 나아짐
 
 결과 공유
