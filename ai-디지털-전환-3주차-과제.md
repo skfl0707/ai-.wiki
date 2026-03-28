@@ -1,4 +1,3 @@
-<img width="1312" height="962" alt="image" src="https://github.com/user-attachments/assets/e9d012b3-1a15-447a-87de-9b8c0629e0a9" />
 1. 데이터 수집 및 학습
 핵심 원리: AI는 단순히 "이건 피카츄다"라고 기억하는 것이 아니라, 업로드된 이미지들 사이의 공통적인 시각적 특징을 추출합니다.
 
